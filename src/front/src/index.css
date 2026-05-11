@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Esto asegura que la aplicación pueda ocupar el 100% real de la ventana */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  /* Opcional: define una fuente base si quieres */
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Cursor pointer para botones y elementos interactivos */
+button,
+[role="button"],
+a,
+input[type="checkbox"],
+input[type="radio"],
+select {
+  cursor: pointer;
+}
+
+/* Desabilita cursor pointer para elementos deshabilitados */
+button:disabled,
+[role="button"][aria-disabled="true"],
+input:disabled,
+select:disabled {
+  cursor: not-allowed;
+}
